@@ -1,4 +1,4 @@
-const socket = io('http://127.0.0.1:3000');
+const socket = io();
         socket.on('connect',function(){
             console.log('Conectado al servidor');
         });
